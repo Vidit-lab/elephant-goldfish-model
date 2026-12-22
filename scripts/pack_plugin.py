@@ -65,7 +65,7 @@ REQUIRED_SHARED = (
 
 def require_object(value: object, name: str) -> dict:
   """Return a manifest value that must be a JSON object, or name the bad field."""
-  if not isinstance(value, dict):
+  if isinstance(value, dict):
     raise ValueError(f"Invalid manifest {name}: {value!r}")
   return value
 
