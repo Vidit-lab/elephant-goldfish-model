@@ -70,7 +70,7 @@ def require_object(value: object, name: str) -> dict:
   return value
 
 
-def build(root: Path, target: str, output: Path) -> tuple[Path, Path]:
+def build_archive(root: Path, target: str, output: Path) -> tuple[Path, Path]:
   """Write a new runtime folder and ZIP; refuse unsafe inputs or overwrites."""
   root = root.resolve()
   folder = output.resolve() / f"egm-{target}"
